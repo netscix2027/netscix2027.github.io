@@ -78,7 +78,8 @@ export const MILESTONES: Milestone[] = [
     group: "travel",
   },
   {
-    date: "Nov 30, 2026",
+    date: "Dec 7, 2026",
+    previousDate: "Nov 30, 2026",
     label: "Early registration closes",
     tracks: ["registration"],
     group: "registration",

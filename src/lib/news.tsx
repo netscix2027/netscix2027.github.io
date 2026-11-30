@@ -1,22 +1,19 @@
 import Link from "next/link";
 
 // Single source of truth for announcements. The /news page renders the whole
-// list. The homepage bar shows only the entries marked `announce`, and the
-// header's News dot is on whenever the list is non-empty.
+// list. The homepage bar shows the two newest entries, and the header's News
+// dot is on whenever the list is non-empty.
 //
 // This file is .tsx rather than .ts because item bodies carry markup.
 
 // `date` is what the page shows (same format as src/lib/dates.ts); `iso` is
 // the machine-readable value for the <time> element. Both are written by hand
 // so an announcement never shifts with the reader's time zone.
-// `announce` puts the item on the homepage bar. The bar is not "the newest
-// few": items are chosen one by one, so it can skip entries in between.
 export type NewsItem = {
   iso: string;
   date: string;
   title: string;
   body: React.ReactNode;
-  announce?: boolean;
 };
 
 // Newest first — this is the order the page renders in.
@@ -27,10 +24,24 @@ export type NewsItem = {
 // rather than read from src/lib/dates.ts, which always holds the current values.
 export const NEWS: NewsItem[] = [
   {
+    iso: "2026-11-30",
+    date: "Nov 30, 2026",
+    title: "Early-bird registration deadline extended to December 7, 2026",
+    body: (
+      <>
+        The early-bird registration deadline has been extended to{" "}
+        <strong className="text-ink">December 7, 2026</strong>. See{" "}
+        <Link href="/registration#deadlines" className="font-medium text-brand hover:underline">
+          registration
+        </Link>{" "}
+        for the updated dates and fees.
+      </>
+    ),
+  },
+  {
     iso: "2026-11-05",
     date: "Nov 5, 2026",
     title: "Invitation letter instructions are available",
-    announce: true,
     body: (
       <>
         Instructions for requesting an invitation letter are now available. See{" "}
@@ -59,7 +70,6 @@ export const NEWS: NewsItem[] = [
     iso: "2026-11-01",
     date: "Nov 1, 2026",
     title: "Registrations are now open",
-    announce: true,
     body: (
       <>
         Registration for NetSciX 2027 is now open. See{" "}

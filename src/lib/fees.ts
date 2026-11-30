@@ -12,8 +12,8 @@ export const TIER_LABEL: Record<Tier, string> = {
 };
 
 export const TIER_WINDOW: Record<Tier, string> = {
-  early: "until Nov 30, 2026",
-  regular: "after Nov 30, 2026",
+  early: "until Dec 7, 2026",
+  regular: "after Dec 7, 2026",
 };
 
 export type Category = "student" | "faculty" | "industry";

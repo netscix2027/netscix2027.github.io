@@ -2,12 +2,13 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { NEWS } from "@/lib/news";
 
-// Slim strip above the hero. Which items appear is chosen on each entry in
-// src/lib/news (`announce`), not by taking the newest few, so the bar can
-// skip an item that sits between two it shows.
+// Slim strip above the hero. NEWS is newest-first, so the first two entries
+// are the latest announcements.
+
+const LATEST_COUNT = 2;
 
 export default function AnnouncementBar() {
-  const announced = NEWS.filter((item) => item.announce);
+  const announced = NEWS.slice(0, LATEST_COUNT);
   if (announced.length === 0) return null;
 
   return (
