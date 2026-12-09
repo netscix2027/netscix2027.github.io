@@ -27,6 +27,14 @@ const NAV: Item[] = [
     ],
   },
   {
+    label: "Program",
+    href: "/program",
+    children: [
+      { label: "Preliminary program", href: "/program#preliminary" },
+      { label: "Presentation guidelines", href: "/program#guidelines" },
+    ],
+  },
+  {
     label: "Submission",
     href: "/submissions",
     children: [
@@ -50,8 +58,8 @@ const NAV: Item[] = [
   },
   {
     // "About" rather than the shorter-lived "Organizers": the page covers the
-    // venue and accommodation again. It is also the narrower label, which is
-    // what keeps the inline nav on one line at the lg breakpoint.
+    // venue and accommodation again. It is also the narrower label, which
+    // helps the inline nav stay on one line.
     label: "About",
     href: "/about",
     children: [
@@ -69,12 +77,6 @@ const NAV: Item[] = [
     // placeholder. Add a child here as each section lands.
     children: [{ label: "Visa Support", href: "/more-info#visa" }],
   },
-  // Program stays consolidated into /more-info until the schedule is finalized.
-  //
-  // {
-  //   label: "Program",
-  //   href: "/program",
-  // },
 ];
 
 export default function Header() {
@@ -123,9 +125,9 @@ export default function Header() {
           />
         </Link>
 
-        {/* Eight top-level entries no longer fit next to the logo at md; the
-            inline nav starts at lg and tablets fall back to the panel below. */}
-        <nav className="hidden lg:flex items-stretch gap-1">
+        {/* Nine top-level entries overflow the header below xl, so the inline
+            nav starts there and narrower windows use the panel below. */}
+        <nav className="hidden xl:flex items-stretch gap-1">
           {NAV.map((item) => (
             <NavTrigger
               key={item.href}
@@ -143,7 +145,7 @@ export default function Header() {
 
         <button
           aria-label="Toggle menu"
-          className="lg:hidden p-2 text-ink"
+          className="xl:hidden p-2 text-ink"
           onClick={() => setMobileOpen((v) => !v)}
         >
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -161,7 +163,7 @@ export default function Header() {
       </div>
 
       {mobileOpen && (
-        <div className="lg:hidden border-t border-gray-200 bg-white">
+        <div className="xl:hidden border-t border-gray-200 bg-white">
           <div className="px-6 py-4 flex flex-col gap-1 max-h-[70vh] overflow-y-auto">
             {NAV.map((item) => (
               <div key={item.href} className="py-1">

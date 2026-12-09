@@ -1,8 +1,7 @@
 import PageHero from "@/components/PageHero";
 
-// Generic placeholder body for pages whose details are not yet finalized.
-// Used by /more-info and by /program (which keeps its original implementation
-// preserved as line comments at the bottom of the file).
+// Generic placeholder body for a page whose details are not yet finalized.
+// Nothing routes here at the moment; /more-info and /program have their own pages.
 export default function MoreInfoNotice({
   title,
   bgImage = "/images/program-bg.jpg",

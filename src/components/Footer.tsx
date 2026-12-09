@@ -24,15 +24,10 @@ export default function Footer() {
           <FooterLink href="/news">News</FooterLink>
           <FooterLink href="/key-dates">Key Dates</FooterLink>
           <FooterLink href="/speakers">Speakers</FooterLink>
+          <FooterLink href="/program">Program</FooterLink>
           <FooterLink href="/submissions">Submission</FooterLink>
           <FooterLink href="/registration">Registration</FooterLink>
           <FooterLink href="/more-info">More Info</FooterLink>
-          {/*
-            Program footer link removed while /program is stubbed. Restore
-            alongside the Header NAV entry and the page file's commented block.
-
-            <FooterLink href="/program">Program</FooterLink>
-          */}
         </FooterCol>
 
         <FooterCol title="ABOUT">

@@ -7,18 +7,14 @@ export const SITE_URL = "https://netscix2027.github.io";
 // `trailingSlash: true` in next.config.mjs, so the sitemap agrees with the
 // canonical URLs and with what the export actually serves.
 //
-// /program is deliberately absent: it is a placeholder that nothing links to
-// (the nav consolidates it into /more-info), so advertising it to crawlers
-// would only offer them a thin, orphaned page.
-//
-// /abstracts is absent for the same reason: it is now a noindex redirect stub
-// left behind by the rename to /submissions, so the sitemap points at the real
-// page instead.
+// /abstracts is absent: it is a noindex redirect stub left behind by the
+// rename to /submissions, so the sitemap points at the real page instead.
 export const SITEMAP_PATHS = [
   "/",
   "/news/",
   "/key-dates/",
   "/speakers/",
+  "/program/",
   "/submissions/",
   "/registration/",
   "/about/",
