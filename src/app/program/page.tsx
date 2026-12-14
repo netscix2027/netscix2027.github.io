@@ -78,9 +78,9 @@ export default function ProgramPage() {
             A few practical notes will help your talk go smoothly.
           </p>
           <ul className="hyphen-list mt-4 space-y-3 text-sm text-gray-700">
-            <li>Your submission ID is listed in the program. Please use it when you name your file.</li>
+            <li>Your presentation ID is listed in the program. Please use it when you name your file.</li>
           <li>
-          Each presentation must be 12 minutes maximum, followed by up to 3 minutes for questions. The schedule is quite tight, so please keep within the limit. Your session chair will interrupt your presentation when your time is up.
+          Each presentation is scheduled to be 12 minutes maximum, followed by up to 3 minutes of questions. The schedule is quite tight, so please keep within the time limit.
             </li>
             <li>
               Slides for the parallel sessions will be loaded ahead of time on a shared laptop, so the
@@ -88,7 +88,7 @@ export default function ProgramPage() {
             </li>
             <li>
               Please upload a PDF or PowerPoint file following the email instructions we send you.
-              Name it with your submission ID (for example, 123.pptx), and send it by the evening
+              Name it with your presentation ID (for example, 123.pptx), and send it by the evening
               before your talk.
             </li>
             <li>
@@ -107,11 +107,10 @@ export default function ProgramPage() {
 
           <h4 className="mt-8 font-serif text-lg font-bold text-ink">Poster location</h4>
           <p className="mt-3 text-gray-600 leading-relaxed">
-            Each day has one poster session, held during the coffee breaks. Your poster can stay
-            up in the common area for the whole day.
+          Each day will hold one poster session. Posters will be displayed in the common area all day, and poster presentations and interaction will take place during the dedicated time periods as shown in the conference program.
           </p>
           <p className="mt-3 text-gray-600 leading-relaxed">
-            Please hang it in your assigned spot before 10:00 am. Pushpins will be available.
+            Please hang it in your assigned spot before 09:30 am. Pushpins will be available.
           </p>
         </div>
       </section>
