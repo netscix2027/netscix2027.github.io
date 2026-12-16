@@ -100,10 +100,15 @@ export default function ProgramPage() {
           <h3 className="mt-12 font-serif text-xl font-bold text-ink">Poster presentations</h3>
 
           <h4 className="mt-6 font-serif text-lg font-bold text-ink">Size and format</h4>
-          <p className="mt-3 text-gray-600 leading-relaxed">
-            Please print your poster in portrait orientation, no larger than A0 (841 × 1189 mm, or
-            33.1 × 46.8 inches).
-          </p>
+          <ul className="hyphen-list mt-4 space-y-3 text-sm text-gray-700">
+            <li>
+          Presenters should bring their own printed poster, and are not required to submit an electronic version..
+            </li>
+            <li>
+              Please print your poster in portrait orientation, no larger than A0 (841 × 1189 mm, or
+              33.1 × 46.8 inches).
+            </li>
+          </ul>
 
           <h4 className="mt-8 font-serif text-lg font-bold text-ink">Poster location</h4>
           <p className="mt-3 text-gray-600 leading-relaxed">
