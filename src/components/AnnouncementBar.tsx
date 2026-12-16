@@ -2,10 +2,10 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { NEWS } from "@/lib/news";
 
-// Slim strip above the hero. NEWS is newest-first, so the first two entries
-// are the latest announcements.
+// Slim strip above the hero. NEWS is newest-first, so the first entry is the
+// latest announcement.
 
-const LATEST_COUNT = 2;
+const LATEST_COUNT = 1;
 
 export default function AnnouncementBar() {
   const announced = NEWS.slice(0, LATEST_COUNT);

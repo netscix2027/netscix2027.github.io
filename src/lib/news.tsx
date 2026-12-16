@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 // Single source of truth for announcements. The /news page renders the whole
-// list. The homepage bar shows the two newest entries, and the header's News
+// list. The homepage bar shows the newest entry, and the header's News
 // dot is on whenever the list is non-empty.
 //
 // This file is .tsx rather than .ts because item bodies carry markup.
@@ -23,6 +23,21 @@ export type NewsItem = {
 // That also means the dates quoted in an item's body are deliberately literal
 // rather than read from src/lib/dates.ts, which always holds the current values.
 export const NEWS: NewsItem[] = [
+  {
+    iso: "2026-12-16",
+    date: "Dec 16, 2026",
+    title: "A preliminary program and presentation guidelines are published",
+    body: (
+      <>
+        A preliminary version of the program and presentation guidelines has been published. See
+        the{" "}
+        <Link href="/program" className="font-medium text-brand hover:underline">
+          program
+        </Link>{" "}
+        for the draft schedule and how to prepare a talk or poster.
+      </>
+    ),
+  },
   {
     iso: "2026-11-30",
     date: "Nov 30, 2026",
