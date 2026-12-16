@@ -28,8 +28,8 @@ export default function ProgramPage() {
             Preliminary program
           </h2>
           <p className="mt-4 text-gray-600 leading-relaxed">
-            A first draft of the school day and the three conference days. Times are in Hong Kong
-            time, and details may still change.
+          A preliminary version of the school day and the three conference days, details may still change.
+          Times are in Hong Kong time.
           </p>
 
           <div className="mt-10 space-y-12">
@@ -110,7 +110,7 @@ export default function ProgramPage() {
           Each day will hold one poster session. Posters will be displayed in the common area all day, and poster presentations and interaction will take place during the dedicated time periods as shown in the conference program.
           </p>
           <p className="mt-3 text-gray-600 leading-relaxed">
-            Please hang it in your assigned spot before 09:30 am. Pushpins will be available.
+            Please hang it in your assigned spot before 09:30 am. Pushpins will be made available.
           </p>
         </div>
       </section>
