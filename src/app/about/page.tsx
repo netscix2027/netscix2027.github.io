@@ -109,7 +109,7 @@ const ACCOMMODATION_GROUPS: { title: string; intro: string; hotels: Hotel[] }[] 
       {
         name: "Sheraton Hong Kong Hotel & Towers (venue)",
         distance: "On-site",
-        note: "The conference venue. Discounted rates for attendees will be provided. Details will be posted soon.",
+        note: "The conference venue. A group rate is available for attendees from 24 to 27 January 2027.",
       },
     ],
   },
@@ -146,6 +146,11 @@ const ACCOMMODATION_GROUPS: { title: string; intro: string; hotels: Hotel[] }[] 
     ],
   },
 ];
+
+// Same inbox as invitation letters and travel support. The subject lets the
+// secretariat sort Sheraton rate requests from the other mail.
+const SECRETARIAT_EMAIL = "netscix2027conf@gmail.com";
+const SHERATON_RATE_SUBJECT = "Sheraton discounted rates";
 
 // Restored together with the Sponsors section below.
 // const SPONSOR_TIERS = [
@@ -354,6 +359,36 @@ export default function AboutPage() {
                     </article>
                   ))}
                 </div>
+                {group.title === "Discounted rates" && (
+                  <div className="mt-6 max-w-3xl">
+                    <p className="text-gray-600 leading-relaxed">
+                      For stays from Sunday, 24 January to Wednesday, 27 January 2027, the Sheraton
+                      offers a guest room with one king bed. The prices per room per night are:
+                    </p>
+                    <ul className="hyphen-list mt-4 space-y-3 text-sm text-gray-700">
+                      <li>
+                        HK$1,450, with one breakfast and complimentary Wi-Fi.
+                      </li>
+                      <li>
+                        HK$1,600, with two breakfasts and complimentary Wi-Fi.
+                      </li>
+                    </ul>
+                    <p className="mt-4 text-gray-600 leading-relaxed">
+                      Rates are subject to tax, currently 3% and liable to change without notice,
+                      and to a 10% service charge, per room per night.
+                    </p>
+                    <p className="mt-4 text-gray-600 leading-relaxed">
+                      Interested attendees should email the conference secretariat at{" "}
+                      <a
+                        href={`mailto:${SECRETARIAT_EMAIL}?subject=${encodeURIComponent(SHERATON_RATE_SUBJECT)}`}
+                        className="font-medium text-brand hover:underline"
+                      >
+                        {SECRETARIAT_EMAIL}
+                      </a>{" "}
+                      with the subject &ldquo;{SHERATON_RATE_SUBJECT}&rdquo;.
+                    </p>
+                  </div>
+                )}
               </div>
             ))}
           </div>
